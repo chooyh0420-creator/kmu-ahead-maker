@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모든 직원이 개발자가 되는 대학 | KMU AHEAD 2027</title>
+<meta name="description" content="현업 직원이 만든 AI 도구를 검수·공유·확산하는 제도 모델 — 계명대학교 KMU AHEAD 2027 연구 실행방안(안)을 한 페이지로 쉽게 정리했습니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="모든 직원이 개발자가 되는 대학 | KMU AHEAD 2027">
+<meta property="og:description" content="직원이 만든 AI 도구를 학교의 도구로 — 규칙·관문·사람·확산 4대 과제를 한눈에">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="theme-color" content="#0a0d36">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235a4ff0'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='26' fill='white' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="header" id="header">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mk">AI</span><span>Every Staff a Maker<small>KMU AHEAD 2027</small></span></a>
+    <nav class="nav" id="nav">
+      <a href="#why">배경</a>
+      <a href="#global">해외 사례</a>
+      <a href="#korea">국내 사례</a>
+      <a href="#plan">4대 과제</a>
+      <a href="#roadmap">로드맵</a>
+      <a href="#visit">연수 연계</a>
+      <a href="#effect">기대효과</a>
+    </nav>
+    <a class="cta-s" href="#summary">3분 요약</a>
+    <button class="burger" id="burger" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="drawer" id="drawer">
+  <a href="#summary">3분 요약</a><a href="#why">배경 — 현장에서 시작된 AI 도구</a><a href="#global">해외 사례</a><a href="#korea">국내 사례</a><a href="#plan">4대 과제</a><a href="#roadmap">로드맵·성과지표</a><a href="#org">추진 체계</a><a href="#visit">현지 연수 연계</a><a href="#effect">기대효과</a>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="top">
+  <div class="hero-bg"><div class="beams"></div>
+  <div class="beam" style="left:16.66%;animation-delay:-1s"></div>
+  <div class="beam" style="left:41.66%;animation-delay:-4s;animation-duration:9s"></div>
+  <div class="beam" style="left:66.66%;animation-delay:-2.5s"></div>
+  <div class="beam" style="left:83.33%;animation-delay:-6s;animation-duration:10s"></div></div>
+  <div class="wrap">
+    <span class="hero-pill rv"><i class="dot"></i>KMU AHEAD 2027 · 연구 실행방안(안)</span>
+    <h1 class="rv d1">모든 직원이<br><span class="grad">개발자</span>가 되는 대학</h1>
+    <p class="hero-sub rv d2">현업 직원이 직접 만든 AI 도구를 <b>검수</b>하고, <b>공유</b>하고, <b>확산</b>하는 제도 모델</p>
+    <div class="hero-cta rv d3">
+      <a class="btn y" href="#summary">3분 만에 이해하기 ↓</a>
+      <a class="btn ghost" href="#plan">4대 과제 바로 보기</a>
+    </div>
+    <p class="hero-meta rv d4">계명대학교 학생처 장학복지팀 · 2026. 12.</p>
+  </div>
+  <div class="devices">
+    <figure class="device rv d2"><div class="bar"><i></i><i></i><i></i><span>계명대 장학금 캘린더</span></div>
+      <video data-auto muted loop playsinline preload="none" poster="assets/img/demo_klink.jpg"><source src="assets/video/demo_klink.mp4" type="video/mp4"></video></figure>
+    <figure class="device mid rv d3"><div class="bar"><i></i><i></i><i></i><span>내 장학금 자가진단</span></div>
+      <video data-auto muted loop playsinline preload="metadata" poster="assets/img/demo_scholar.jpg"><source src="assets/video/demo_scholar.mp4" type="video/mp4"></video></figure>
+    <figure class="device rv d4"><div class="bar"><i></i><i></i><i></i><span>천원의 아침밥 실시간 현황</span></div>
+      <video data-auto muted loop playsinline preload="none" poster="assets/img/demo_breakfast_d.jpg"><source src="assets/video/demo_breakfast_d.mp4" type="video/mp4"></video></figure>
+  </div>
+</section>
+
+<!-- ===================== SUMMARY ===================== -->
+<section id="summary">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">3분 요약</span>
+      <h2 class="sec-title">이 연구를 <span class="hl">세 문장</span>으로 먼저 볼게요</h2>
+    </div>
+    <div class="sum-grid">
+      <article class="sum-card rv">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5a4ff0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M4.9 4.9l2.8 2.8M2 12h4M19.1 4.9l-2.8 2.8M22 12h-4"/><circle cx="12" cy="14" r="5"/></svg></div>
+        <span class="k">01 · 지금</span>
+        <h3>직원이 직접 만든 AI 도구가 학생 불편을 줄이고 있어요</h3>
+        <p>장학 서비스 3종이 2만 회 가까이 쓰였어요. 그런데 개발·운영·문의 응대를 <b>만든 직원 한 명</b>이 모두 맡고 있어요.</p>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </article>
+      <article class="sum-card rv d1">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5a4ff0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div>
+        <span class="k">02 · 그래서</span>
+        <h3>학교가 4가지 장치를 갖추면 개인의 시도가 학교의 도구가 돼요</h3>
+        <div class="abcd">
+          <span><i class="code A">A</i>규칙</span><span><i class="code B">B</i>관문</span>
+          <span><i class="code C">C</i>사람</span><span><i class="code D">D</i>확산</span>
+        </div>
+        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </article>
+      <article class="sum-card last rv d2">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e8f86f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+        <span class="k">03 · 2030년까지</span>
+        <h3>담당자가 바뀌어도 멈추지 않는 체계를 만들어요</h3>
+        <div class="goal4">
+          <div><b data-count="30">30</b><small>등록 도구(건)</small></div>
+          <div><b data-count="80">80</b><small>메이커스 수료자(명)</small></div>
+          <div><b data-count="20">20</b><small>타 부서 확산(건)</small></div>
+          <div><b data-count="90" data-suffix="%">90%</b><small>인수인계 후 운영 유지율</small></div>
+        </div>
+      </article>
+    </div>
+    <p class="one-line rv"><small>한 줄로 말하면</small>“한 사람의 시도를, <span class="hl">대학의 체계</span>로”</p>
+  </div>
+</section>
+
+<!-- ===================== WHY ===================== -->
+<section id="why" class="alt">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">배경 · 현장에서 시작된 AI 도구</span>
+      <h2 class="sec-title">학생 곁의 직원이<br><span class="hl">학생의 불편</span>을 먼저 찾았어요</h2>
+      <p class="sec-sub">장학 업무를 맡은 직원이 생성형 AI로 직접 만든 서비스 3종 (2026. 7.~)</p>
+    </div>
+    <div class="svc-grid">
+      <article class="card svc rv">
+        <div class="shot"><span class="live">실제 화면</span><video data-auto muted loop playsinline preload="none" poster="assets/img/demo_scholar.jpg"><source src="assets/video/demo_scholar.mp4" type="video/mp4"></video></div>
+        <div class="body">
+          <h3>내 장학금 자가진단</h3>
+          <p class="pain">지원구간·학업정보로 받을 수 있는 장학금을 몰라 문의</p>
+          <p>학자금지원구간·학년·계열·평점을 넣으면 받을 수 있는 장학금과 예상 금액·신청 방법을 안내해요.</p>
+          <div class="stat"><div><b data-count="13600" data-suffix="+">13,600+</b> <span>회 방문</span></div><a class="open" href="https://kmu-scholarship.pages.dev/" target="_blank" rel="noopener">열어 보기 ↗</a></div>
+        </div>
+      </article>
+      <article class="card svc rv d1">
+        <div class="shot"><span class="live">실제 화면</span><video data-auto muted loop playsinline preload="none" poster="assets/img/demo_breakfast_d.jpg"><source src="assets/video/demo_breakfast_d.mp4" type="video/mp4"></video></div>
+        <div class="body">
+          <h3>천원의 아침밥 실시간 현황</h3>
+          <p class="pain">선착순 마감 여부를 몰라 헛걸음</p>
+          <p>식수 집계를 자동화하고 배식 현황을 실시간으로 보여 줘서 학생의 헛걸음을 줄여요.</p>
+          <div class="stat"><div><b data-count="5400" data-suffix="+">5,400+</b> <span>회 방문</span></div><a class="open" href="https://kmu-scholarship.pages.dev/breakfast" target="_blank" rel="noopener">열어 보기 ↗</a></div>
+        </div>
+      </article>
+      <article class="card svc rv d2">
+        <div class="shot"><span class="live">실제 화면</span><video data-auto muted loop playsinline preload="none" poster="assets/img/demo_klink.jpg"><source src="assets/video/demo_klink.mp4" type="video/mp4"></video></div>
+        <div class="body">
+          <h3>계명대 장학금 캘린더</h3>
+          <p class="pain">장학금 지급일을 몰라 반복 문의</p>
+          <p>신청 기간과 지급 예정일을 한 달력에 모아, 일정이 정해지는 대로 바로 반영해요.</p>
+          <div class="stat"><div><b data-count="750" data-suffix="+">750+</b> <span>회 방문</span></div><a class="open" href="https://k-link.pages.dev/" target="_blank" rel="noopener">열어 보기 ↗</a></div>
+        </div>
+      </article>
+    </div>
+    <div class="awards rv">
+      <div class="award"><span class="ic">🏆</span><div><b>「계명 AI 역량활용 성과 공유회」 우수상</b><span>교내 수상</span></div></div>
+      <button class="award cert" data-lb="assets/img/shot_cert.jpg"><img src="assets/img/shot_cert.jpg" alt="저작권 등록증"><div style="text-align:left"><b>저작권 등록 제C-2026-048495호</b><span>장학금 자가진단 · 눌러서 크게 보기</span></div></button>
+    </div>
+    <p class="note rv" style="text-align:center;margin-top:14px">※ 이용 실적은 각 사이트 방문 집계 기준</p>
+
+    <h3 class="sub-title rv" style="justify-content:center">그런데, 이런 한계가 드러났어요</h3>
+    <div class="points">
+      <div class="point rv"><span class="n">Point 1.</span><div><h4>1인 의존</h4><p>개발·운영·문의 응대를 만든 직원 한 명이 모두 맡아요.</p></div></div>
+      <div class="point rv d1"><span class="n">Point 2.</span><div><h4>인수인계 불가</h4><p>담당자가 바뀌면 고치거나 운영할 사람이 없어요.</p></div></div>
+      <div class="point rv"><span class="n">Point 3.</span><div><h4>검수 기준 부재</h4><p>개인정보·보안을 누가 확인했는지 기록이 없어요.</p></div></div>
+      <div class="point rv d1"><span class="n">Point 4.</span><div><h4>확산 경로 부재</h4><p>다른 부서는 알 방법도, 가져다 쓸 절차도 없어요.</p></div></div>
+    </div>
+    <div class="result rv"><span class="tag">그 결과</span><p class="big">좋은 도구가 <span class="yel">만든 사람과 함께 멈추거나</span>, 한 부서 안에 머물러요.</p></div>
+  </div>
+</section>
+
+<!-- ===================== NEEDS ===================== -->
+<section id="needs">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">그래서 필요한 것</span>
+      <h2 class="sec-title">개인의 시도를 대학의 체계로 바꾸는<br><span class="hl">4가지 장치</span></h2>
+      <p class="sec-sub">해외·국내 사례를 살펴보니, 잘하는 곳은 이 네 가지를 함께 갖추고 있었어요.</p>
+    </div>
+    <div class="hexes">
+      <div class="hexw rv"><div class="hex A"><span class="L">A</span><span class="K">규칙</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div><p><b>지켜야 할 규칙</b>어떤 자료를, 어떤 도구로, 어디까지 써도 되는지</p></div>
+      <div class="hexw rv d1"><div class="hex B"><span class="L">B</span><span class="K">관문</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><p><b>거쳐야 할 관문</b>누가 확인하고 어떻게 학교 도구로 올리는지</p></div>
+      <div class="hexw rv d2"><div class="hex C"><span class="L">C</span><span class="K">사람</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.7.8 2.7 2.6 3 5.2"/></svg></div><p><b>키워야 할 사람</b>개발 경험이 없어도 첫 도구를 만들 수 있게</p></div>
+      <div class="hexw rv d3"><div class="hex D"><span class="L">D</span><span class="K">확산</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.5"/><circle cx="4.5" cy="5" r="2"/><circle cx="19.5" cy="5" r="2"/><circle cx="4.5" cy="19" r="2"/><circle cx="19.5" cy="19" r="2"/><path d="M6 6.5l4.2 3.8M18 6.5l-4.2 3.8M6 17.5l4.2-3.8M18 17.5l-4.2-3.8"/></svg></div><p><b>넓혀 갈 장치</b>다른 부서가 찾아 쓰고, 효과를 숫자로 확인</p></div>
+    </div>
+    <div class="shift rv"><span class="from">개인의 열정</span><span class="arr"></span><span class="to">대학의 체계</span></div>
+  </div>
+</section>
+
+<!-- ===================== GLOBAL ===================== -->
+<section id="global" class="lav">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">해외 사례 6</span>
+      <h2 class="sec-title">해외 대학과 AI 기업은<br>이미 <span class="hl">제도</span>로 운영하고 있어요</h2>
+      <p class="sec-sub">플랫폼 · 검수 · 공모 · 공유를 묶어서 — 카드를 누르면 자세한 운영 방식이 열려요.</p>
+    </div>
+    <div class="case-grid" id="caseGrid"></div>
+    <p class="note rv" style="text-align:center;margin-top:22px"><span class="chip y">현지 방문</span> 표시는 2027. 1. 연수에서 직접 찾아가 확인할 기관이에요.</p>
+  </div>
+</section>
+
+<!-- ===================== KOREA ===================== -->
+<section id="korea">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">국내 사례</span>
+      <h2 class="sec-title">국내 공공부문은<br><span class="hl">개인 → 기관 → 정부</span>로 번지고 있어요</h2>
+      <p class="sec-sub">개발 경력 없는 공무원이 만든 도구가 상을 받고, 정부가 제도로 받쳐 주는 중이에요.</p>
+    </div>
+    <div class="lane-flow rv" role="tablist">
+      <button class="on" data-lane="p"><b>개인</b><span>직접 만들기</span></button><i>→</i>
+      <button data-lane="o"><b>기관</b><span>조직이 운영하기</span></button><i>→</i>
+      <button data-lane="g"><b>정부</b><span>제도·인재·경진대회</span></button>
+    </div>
+
+    <!-- 개인 -->
+    <div class="tabpanel on" data-lane-panel="p">
+      <div class="k-grid">
+        <article class="card kc rv"><div class="top"><span class="chip">성남시 · AI반도체과</span><span class="chip k">AI 챔피언 그린·블루</span></div>
+          <h3>바이브코딩으로 만든 공문 자동화</h3><p>공사 설계 뒤 필요한 공문 5건을 한 번에 작성해요.</p>
+          <div class="big">30분 → 3분<small>부서 서무의 월간 SNS 게시물 취합</small></div>
+          <p class="note">시청 AI 경진대회 대상 · 2025 범정부 적극행정 장려상</p></article>
+        <article class="card kc rv d1"><div class="top"><span class="chip">서울시 · 데이터전략과</span><span class="chip k">RAG 지식 검색</span></div>
+          <h3>「서울 AX 통합관리 시스템」</h3><p>쌓인 분석기획서에서 유사 사례·데이터·분석 방법을 찾아 줘요.</p>
+          <div class="big">5천만 원<small>외부 개발비 최소 절감 추산</small></div>
+          <p class="note">개인의 업무 경험을 조직이 검색·재사용하는 지식 자산으로</p></article>
+        <article class="card kc rv"><div class="top"><span class="chip">광양시 · 디지털정보과</span><span class="chip k">동호회로 확산</span></div>
+          <h3>「K-지방직 정책서랍」 · 「리기안」</h3><p>부서를 옮길 때마다 공문을 처음부터 다시 쓰던 부담을 줄였어요.</p>
+          <div class="big">20건<small>AI 챔피언 교육 선발 (기초지자체 최다)</small></div>
+          <p class="note">2024년 AI 활용연구 동호회 결성 → 동료에게 확산</p></article>
+        <article class="card kc rv d1"><div class="top"><span class="chip">서울 광진구</span><span class="chip k">오픈소스 공개</span></div>
+          <h3>「kordoc」 · 「한국법 MCP」</h3><p>한글·PDF를 AI가 읽는 문서로 바꾸고, 법령 인용이 실제로 있는지 확인해요.</p>
+          <div class="big">18종<small>오픈소스 공개 · 깃허브 스타 5,400개</small></div>
+          <p class="note">공개해서 기관 밖까지 함께 써요</p></article>
+      </div>
+
+      <div class="spot rv" style="margin-top:26px">
+        <div class="spot-head">
+          <div><span class="chip y">2026. 9. 지방정부 AI 우수사례 발표대회 · 장관상 6곳</span>
+            <h3 style="margin-top:10px">6곳 중 4곳은 <span class="hl">현업 직원이 예산 없이 직접</span> 만들었어요</h3></div>
+          <div class="ring" data-ring="67"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#e3e6ff" stroke-width="14"/><circle class="rg" cx="60" cy="60" r="50" fill="none" stroke="#14a670" stroke-width="14" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="314" style="transition:stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1)"/></svg><div class="v">4/6<small>직원이 직접</small></div></div>
+        </div>
+        <div class="six">
+          <div class="s"><span class="who me">● 직원 직접 · 예산 0원</span><h4>대구 수성구 「부동산 안전거래 시스템」</h4><p>코딩을 배운 적 없는 시설직 공무원이 약 4개월 만에 개발. 광고 표기 12개 항목을 건축물대장과 대조해 주고, 누적 1만 1,125회 쓰였어요.</p></div>
+          <div class="s"><span class="who me">● 직원 직접 · 외부 용역 없음</span><h4>김해 「김해 AI 혁신 플랫폼」</h4><p>공무원이 AI 에이전트 6종(당직 비서·사업계획 관리 등)을 설계·개발하고 소스코드를 다른 지방정부에 공개했어요.</p></div>
+          <div class="s"><span class="who me">● 직원 직접 · 별도 예산 없음</span><h4>세종 「세종SIREN」</h4><p>재난안전상황실 근무자가 만든 재난 대응 플랫폼. 재난 1건 전파가 10분 넘게 걸리던 일을 10초 안에 초안으로 만들어요.</p></div>
+          <div class="s"><span class="who me">● 구청 직접 · 별도 예산 없음</span><h4>청주 상당구 「상당맵」</h4><p>침수·붕괴 위험 등 485곳을 한 지도에 모으고, 하천 수위와 특보를 자동 반영해요. 주민도 정보 수정에 참여해요.</p></div>
+          <div class="s muted"><span class="who ven">○ 업체 협력형</span><h4>부산 「AI부기주무관」</h4><p>민간 AI 모델로 만든 시 특화 업무 챗봇 — 문서 추천·요약, 11종 문서 초안 작성.</p></div>
+          <div class="s muted"><span class="who ven">○ 장비 구축 사업</span><h4>인천 지하철 AI 피난안내</h4><p>화재 시 최적 피난 경로를 LED·음성으로 안내 — 평균 피난 시간 17% 단축.</p></div>
+        </div>
+      </div>
+      <div class="mvp">
+        <div class="rv"><div class="vid-card"><div class="yt" data-yt="gT_zk1tYg5Y" data-title="세종시 자체 개발 AI 플랫폼 '세종 SIREN' 시범 운영" data-ch="대전MBC"></div></div></div>
+        <div class="rv d1"><div class="vid-card"><div class="yt" data-yt="rvu4kJqFpG8" data-title="문과 출신 공무원들도 AI로 코딩하는 시대" data-ch="YTN"></div></div></div>
+      </div>
+    </div>
+
+    <!-- 기관 -->
+    <div class="tabpanel" data-lane-panel="o">
+      <div class="k-grid">
+        <article class="card kc"><div class="top"><span class="chip">전북특별자치도 「전북AI」</span><span class="chip y">대통령상</span></div>
+          <h3>도가 직접 구축한 생성형 AI — <span class="hl">담당자가 바뀌어도 이어지게</span></h3>
+          <div class="mini-nums"><div><b>99종</b><span>기능</span></div><div><b>9,240명</b><span>계정 수</span></div><div><b>3억 → 25억</b><span>서버 구축비 → 구독료 절감 기대</span></div><div><b>2만 4천</b><span>도·시·군 확대 계획</span></div></div>
+          <ul><li>새 모델이 나오면 담당자가 직접 검증·교체 — 추가 외주비 없이</li><li><b>연구회</b>를 만들어 조직이 운영하고, 모든 작업을 기록으로 남겨요</li></ul></article>
+        <article class="card kc"><div class="top"><span class="chip">서울 광진구</span><span class="chip y">국무총리상</span></div>
+          <h3>AI 챔피언 중심 4단계 체계</h3>
+          <div class="stage3" style="grid-template-columns:repeat(4,1fr)"><div style="background:#7c72ff"><b>기획</b></div><div style="background:var(--indigo2)"><b>개발</b></div><div style="background:#3b30c4"><b>검증</b></div><div style="background:var(--navy)"><b>활용</b></div></div>
+          <ul><li>실무자가 현장 문제를 개발 과제로 → 직접 만든 도구를 검증 → 전 부서로 확산</li><li>도구 6종을 전사 AI 플랫폼 「광진GPT」에 연동 — 외주 개발비 환산 <b>약 15억 원</b></li></ul></article>
+        <article class="card kc"><div class="top"><span class="chip">공공기관 AI 혁신 챌린지</span><span class="chip k">재경부·과기정통부</span></div>
+          <h3>기관 단위 대회 — 우수 기관에 <span class="hl">경영평가 가점</span></h3>
+          <div class="mini-nums" style="grid-template-columns:repeat(3,1fr)"><div><b>105개</b><span>참여 기관</span></div><div><b>316건</b><span>제출 과제</span></div><div><b>30건</b><span>혁신 우수과제</span></div></div>
+          <p>새로 만든 서비스(실증)와 써서 효과 본 사례(활용) 두 부문으로 평가해요.</p></article>
+        <article class="card kc"><div class="top"><span class="chip">aT · KICOX</span><span class="chip k">공공기관 자체 운영</span></div>
+          <h3>교육 → 직접 개발 → 경진대회 → 현업 도입을 한 해에</h3>
+          <dl class="kv"><div><dt>aT</dt><dd>직원 30명 선발 → 6주 실습 교육 → 우수작 6건 · AI 챔피언 7명</dd></div><div><dt>KICOX</dt><dd>익명 아이디어 오픈콜, 결과와 <b>시도까지 함께 보는 투트랙 심사</b> → 도구 19건을 「기관 혁신 자산」으로 관리</dd></div></dl></article>
+      </div>
+      <div class="mvp">
+        <div><div class="vid-card"><div class="yt" data-yt="FmOtDr1OqDg" data-title="전북특별자치도, 자체 기술력으로 행정용 AI 개발" data-ch="MBN"></div></div></div>
+        <div class="card kc" style="justify-content:center"><span class="chip">공통점</span><h3>개인이 만든 도구를 <span class="hl">조직의 시스템</span>으로</h3><ul><li>연구회·작업 기록으로 담당자 교체에도 유지 (전북)</li><li>검증된 도구는 전사 플랫폼에 연동 (광진구)</li><li>기관 평가·성과와 연결 (공공기관 챌린지)</li><li>발굴한 도구를 기관 자산으로 등록 (KICOX)</li></ul></div>
+      </div>
+    </div>
+
+    <!-- 정부 -->
+    <div class="tabpanel" data-lane-panel="g">
+      <div class="k-grid">
+        <article class="card kc"><div class="top"><span class="chip">행정안전부 · 2026. 9. 8. 국무회의</span><span class="chip k">제도</span></div>
+          <h3>「공무원 AI 직접개발 활성화 및 확산 방안」</h3>
+          <p><b>개인이 실험하고, 검증된 성과는 조직이 책임지고 확산</b>하는 3단계 관리</p>
+          <div class="stage3"><div style="background:#7c72ff"><b>1 실험·검증</b><span>최소한의 자체 확인으로 바로 착수</span></div><div style="background:var(--indigo2)"><b>2 운영관리</b><span>소관 부서가 확인하고 운영 책임</span></div><div style="background:var(--navy)"><b>3 정보화사업 전환</b><span>규모가 크면 정식 사업으로</span></div></div>
+          <p class="note" style="margin-top:6px">직접 개발의 걸림돌 (설명회 참석 공무원 244명 조사)</p>
+          <div class="bars" data-bars><div class="r"><span>개발환경·구독료 부족</span><span class="t"><i data-w="68"></i></span><b>68%</b></div><div class="r"><span>보안지침 적용 곤란</span><span class="t"><i data-w="59"></i></span><b>59%</b></div><div class="r"><span>데이터 연계 곤란</span><span class="t"><i data-w="40"></i></span><b>40%</b></div></div></article>
+        <article class="card kc"><div class="top"><span class="chip">행정안전부 · NIA</span><span class="chip k">인재</span></div>
+          <h3>AI 챔피언 — 현업 공무원을 3단계로 인증</h3>
+          <div class="stairs"><div style="height:42%;background:#2fb06a"><b>그린</b><span>기본 AI 활용</span></div><div style="height:70%;background:var(--B)"><b>블루</b><span>업무 적용·서비스 구현</span></div><div style="height:100%;background:#22243a"><b>블랙</b><span>고도화 문제 해결·조직 확산</span></div></div>
+          <ul><li>2030년까지 <b>2만 명</b>(공공 직원의 약 2%) 양성 목표</li><li>블랙 과정: 225명 지원 → 48명 선발, 소속 기관 과제를 20일 프로젝트로</li></ul></article>
+        <article class="card kc"><div class="top"><span class="chip">행정안전부 · 2026. 11.</span><span class="chip k">경진대회</span></div>
+          <h3>2026 공공 AI 대전환 챌린지</h3>
+          <div class="mini-nums"><div><b>1,035팀</b><span>예선 참가</span></div><div><b>23팀</b><span>결선 진출</span></div><div><b>5명 중 4명</b><span>현업 부서 소속</span></div><div><b>23점</b><span>시상</span></div></div>
+          <ul><li>범정부 공통 지정과제 1번이 <b>「인수인계(업무바통)」</b> — 담당자 교체는 공공 전체의 숙제</li><li>우수작은 2027년 정식 개발해 범정부 공동 활용 검토</li></ul></article>
+        <div><div class="vid-card"><div class="yt" data-yt="SD3N28SC-YM" data-title="과장급 공직자도 AI 직접 만든다… 공공 AI 대전환 챌린지" data-ch="목포MBC"></div></div>
+          <div class="card kc" style="margin-top:16px"><span class="chip">AI 정부 실험실 (2026. 7.~)</span><div class="mini-nums" style="grid-template-columns:repeat(2,1fr)"><div><b>2,073명</b><span>공공 GitLab 가입 공무원</span></div><div><b>1,086개</b><span>실험실 저장소 과제</span></div></div></div></div>
+      </div>
+    </div>
+
+    <h3 class="sub-title rv">해외 + 국내에서 우리 대학이 가져올 것</h3>
+    <div class="syn">
+      <div class="card sc rv"><span class="lbl">01 · 규칙</span><h4><i class="code A">A</i>위험도별 기준</h4><p><b>해외</b> 위험한 기능만 추가 승인(Stanford), 데이터 등급별 허용표(Berkeley)</p><p><b>국내</b> 실험은 가볍게, 운영은 기관이 책임(행정안전부 3단계)</p><span class="to">→ 개발 규칙 정립</span></div>
+      <div class="card sc rv d1"><span class="lbl">02 · 관문</span><h4><i class="code B">B</i>검수·등록</h4><p><b>해외</b> 부서 비서를 중앙 팀과 공동 검토(Berkeley), 공유 범위 관리(OpenAI·Google)</p><p><b>국내</b> 적용 전 운영부서 승인(행정안전부), 연구회·작업 기록(전북)</p><span class="to">→ 직원 개발 도구 등록제</span></div>
+      <div class="card sc rv d2"><span class="lbl">03 · 사람</span><h4><i class="code C">C</i>공모·교육·인증</h4><p><b>해외</b> 제안서 공모(ASU), 아이디어 상담(UCSD), 툴킷·워크숍(U-M)</p><p><b>국내</b> AI 챔피언 인증, 기관 자체 교육(aT), 투트랙 심사(KICOX)</p><span class="to">→ AHEAD 메이커스</span></div>
+      <div class="card sc rv d3"><span class="lbl">04 · 확산</span><h4><i class="code D">D</i>공유·측정</h4><p><b>해외</b> 비교 집단으로 효과 측정(Georgia State)</p><p><b>국내</b> 시간·비용으로 효과 제시(성남·서울), 소스 공개(광진구), 경영평가 연계</p><span class="to">→ 확산과 성과관리</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== VISION ===================== -->
+<section id="plan" class="vision dark">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">우리 대학의 답 · 비전</span></div>
+    <p class="vis-statement rv">모든 직원이<br>개발자가 되는 대학</p>
+    <p class="vis-goal rv d1">2030년까지 직원이 만든 AI 도구가 <b>검수를 거쳐 학교 도구</b>가 되고,<br>담당자가 바뀌어도 <b>멈추지 않는 체계</b>를 정착시켜요.</p>
+    <div class="counters">
+      <div class="counter rv"><b data-count="30" data-suffix="건">30건</b><span>등록 도구</span><small>2030 누적</small></div>
+      <div class="counter rv d1"><b data-count="80" data-suffix="명">80명</b><span>메이커스 수료자</span><small>2030 누적</small></div>
+      <div class="counter rv d2"><b data-count="20" data-suffix="건">20건</b><span>타 부서 확산</span><small>2030 누적</small></div>
+      <div class="counter rv d3"><b data-count="90" data-suffix="%">90%</b><span>인수인계 후 운영 유지율</span><small>2030 목표</small></div>
+    </div>
+    <div class="principles">
+      <div class="rv"><b>위험한 것만 깊게</b><span>개인정보가 없으면 간이 검수</span></div>
+      <div class="rv d1"><b>있는 것부터 활용</b><span>기존 플랫폼·전자결재·교육 과정 위에</span></div>
+      <div class="rv d2"><b>실패도 성과로</b><span>결과와 시도를 함께 평가</span></div>
+      <div class="rv d3"><b>숫자로 증명</b><span>도입 전후 시간·문의 측정</span></div>
+    </div>
+    <p class="base rv">기반 · AI 활용 가이드라인 · 대학 생성형 AI 플랫폼 · 전자결재 · 부서 간 협업 프로그램</p>
+  </div>
+</section>
+
+<!-- ===================== EXPLORER ===================== -->
+<section id="system" class="alt">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">과제 체계</span>
+      <h2 class="sec-title"><span class="hl">4대 발전과제 · 12개 세부과제</span>를<br>눌러서 살펴보세요</h2>
+      <p class="sec-sub">과제마다 세부과제 3개, 프로그램 2개씩 — 총 24개 프로그램과 연도별 계획이 담겨 있어요.</p>
+    </div>
+    <div class="explorer rv">
+      <div class="ex-tabs" id="exTabs"></div>
+      <div class="card ex-panel" id="exPanel"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== A ===================== -->
+<section id="rule">
+  <div class="wrap">
+    <div class="dd-head rv"><i class="code A">A</i><div><span class="k">발전과제 A · 직원 AI 개발 규칙 정립</span><h2>위험한 것만 깊게 — <span class="hl">정보 공개 수준</span>에 따라 검수를 다르게</h2><p>「AI 활용 가이드라인」(2026. 9.)의 6단계 정보 공개 수준을 그대로 적용해요.</p></div></div>
+    <p class="q-toggle rv">내 도구가 다루는 자료는? <span class="note" style="font-weight:600">— 하나를 골라 보세요</span></p>
+    <div class="levels rv" id="levels">
+      <button class="level lv1 on" data-lv="0"><b>공개</b><span>누구나 볼 수 있는 정보</span></button>
+      <button class="level lv2" data-lv="1"><b>내부 공유</b><span>교직원끼리 보는 자료</span></button>
+      <button class="level lv3" data-lv="2"><b>개인정보</b><span>학번·성적·소득구간 등</span></button>
+      <button class="level lv4" data-lv="3"><b>제한·민감·기밀</b><span>가이드라인 정의에 따름</span></button>
+    </div>
+    <div class="lv-out rv" id="lvOut"></div>
+    <div class="lv-ex rv" id="lvEx"></div>
+    <p class="note rv" style="margin-top:10px">※ 업무 사례별로 「입력할 수 있는 자료」와 「쓸 수 있는 AI 도구」를 정리해 세부 지침에 수록해요.</p>
+
+    <h3 class="sub-title rv">5단계 개발 규칙 — 단계마다 남기는 것</h3>
+    <div class="rule5 rv"><div><b>1. 제안</b><span>제안서 1장</span></div><div><b>2. 개발</b><span>시험 기록·설명서</span></div><div><b>3. 검수</b><span>검수 결과서</span></div><div><b>4. 등록</b><span>등록번호·책임자</span></div><div><b>5. 인수인계</b><span>인수인계서</span></div></div>
+
+    <h3 class="sub-title rv">학생에게 닿는 도구라면 꼭 지킬 3원칙</h3>
+    <div class="three">
+      <div class="card pr rv"><span class="n">원칙 1</span><div><b>사람 최종 확인</b><span>학생에게 나가는 안내·결정은 담당자가 확인한 뒤 보내요.</span></div></div>
+      <div class="card pr rv d1"><span class="n">원칙 2</span><div><b>AI 사용 표시</b><span>학생용 화면에 AI의 도움을 받았다는 사실과 문의처를 표시해요.</span></div></div>
+      <div class="card pr rv d2"><span class="n">원칙 3</span><div><b>멈춤 절차</b><span>잘못된 안내가 나가면 바로 멈추고 원래 방식으로 돌아가요.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== B ===================== -->
+<section id="gate" class="alt">
+  <div class="wrap">
+    <div class="dd-head rv"><i class="code B">B</i><div><span class="k">발전과제 B · 직원 개발 도구 등록제</span><h2>‘내 것’에서 <span class="hl">‘학교 것’</span>으로 올리는 관문</h2><p>개인정보가 없으면 1주 간이 검수, 개인정보를 다루면 3자 정식 검수를 거쳐 등록해요.</p></div></div>
+    <div class="flow-wrap">
+      <div class="rv">
+        <div class="q-toggle">우리 도구에 개인정보가 있나요?
+          <span class="seg" id="privSeg"><button class="on" data-p="no">없어요</button><button data-p="yes">있어요</button></span></div>
+        <div class="gflow" id="gflow">
+          <div class="gstep on" data-k="all"><span class="no">1</span><div><b>제안서</b><span>불편 · 사용자 · 데이터를 1장에</span></div></div>
+          <div class="gstep on" data-k="all"><span class="no">2</span><div><b>개발 · 시험</b><span>실사용자 3명 이상이 써 보고 의견</span></div></div>
+          <div class="gsplit">
+            <div class="gstep on" data-k="no"><span class="no">3</span><div><b>간이 검수</b><span>부서장·전산 · 1주</span></div></div>
+            <div class="gstep off" data-k="yes"><span class="no">3</span><div><b>3자 정식 검수</b><span>현업·전산·개인정보 담당</span></div></div>
+          </div>
+          <div class="gstep on" data-k="all"><span class="no">4</span><div><b>시범 등록</b><span>만든 부서·신청 부서에서 3~6개월 사용</span></div></div>
+          <div class="gstep on" data-k="all"><span class="no">5</span><div><b>정식 등록</b><span>시범 결과 확인 후 「학교 도구함」에 게시</span></div></div>
+          <div class="gstep on" data-k="all"><span class="no">6</span><div><b>연 1회 점검</b><span>운영 책임자 + 대체 담당자, 2명이 확인</span></div></div>
+          <div class="gstep on" data-k="all"><span class="no">7</span><div><b>유지 · 폐기 · 이관</b><span>쓰지 않으면 폐기, 이용이 많으면 전산팀으로 이관</span></div></div>
+        </div>
+      </div>
+      <div class="rv d1">
+        <div class="card checklist">
+          <h4>검수 체크리스트 <span class="note">— 눌러서 체크해 보세요</span></h4>
+          <div id="checks">
+            <div class="ck"><i></i>정보 공개 수준(가이드라인 6단계) 기재</div>
+            <div class="ck"><i></i>학교 허용 도구·계정으로 제작</div>
+            <div class="ck"><i></i>실사용자 3명 이상 시험·의견</div>
+            <div class="ck"><i></i>사용 설명서·운영 문서 구비</div>
+            <div class="ck"><i></i>운영 책임자·대체 담당자 지정</div>
+            <div class="ck"><i></i>오류 시 멈춤·복귀 방법 마련</div>
+          </div>
+          <div class="ck-done" id="ckDone">6개 중 0개 확인</div>
+        </div>
+        <div class="toolcard">
+          <div class="th"><span>학교 도구함 카드 (예시)</span><span>등록번호 2027-001</span></div>
+          <div class="tb"><b>계명대 장학금 캘린더 <span class="chip g">공개</span><span class="chip v">정식</span></b>
+            <span>하는 일 · 장학금 지급 예정일 안내</span><span>만든 부서 · 학생처 장학복지팀</span><span>운영 · 책임자 + 대체 담당자 · 매년 점검</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="bands rv"><div><b>첫 검수 대상</b> · 장학 서비스 3종 (장학금 자가진단 · 천원의 아침밥 실시간 현황 · 계명대 장학금 캘린더)</div><div><b>등록제 양식 4종</b> · 제안서 · 검수 체크리스트 · 등록 도구 목록 · 운영·인수인계 안내서</div></div>
+  </div>
+</section>
+
+<!-- ===================== C ===================== -->
+<section id="makers">
+  <div class="wrap">
+    <div class="dd-head rv"><i class="code C">C</i><div><span class="k">발전과제 C · AHEAD 메이커스</span><h2>개발 경험이 없어도 <span class="hl">7주 만에 첫 도구</span></h2><p>부서의 불편 과제를 공모로 모으고, 기수별로 함께 만들어요.</p></div></div>
+    <div class="weeks rv">
+      <div class="wk"><span class="w">1주</span><b>과제 찾기</b><span>반복 문의·수작업 중 1개 선정, 제안서 1장</span></div>
+      <div class="wk"><span class="w">2~5주</span><b>첫 도구 만들기</b><span>주 1회 실습, 멘토 상담, 실제 사용자 시험</span></div>
+      <div class="wk"><span class="w">6주</span><b>검수 받기</b><span>체크리스트 작성, 지적 사항 보완</span></div>
+      <div class="wk"><span class="w">7주</span><b>공유하기</b><span>성과공유회 발표, 학교 도구함 등록</span></div>
+    </div>
+    <div class="cert3" style="margin-top:56px">
+      <div class="rv">
+        <h3 class="sub-title" style="margin-top:0">메이커 3단계 인증</h3>
+        <div class="stair" id="stair">
+          <div style="height:40%;background:#46c29a" data-h="40%"><b>새싹</b><span>본인 업무 도구 1개</span><em>1단계</em></div>
+          <div style="height:68%;background:var(--C)" data-h="68%"><b>실천</b><span>등록제 통과 1개 이상</span><em>2단계</em></div>
+          <div style="height:100%;background:#075e49" data-h="100%"><b>확산</b><span>타 부서 사용 + 멘토</span><em>3단계</em></div>
+        </div>
+        <p class="note" style="margin-top:10px">참고: 행정안전부 AI 챔피언 그린 ↔ 새싹 · 블루 ↔ 실천 · 블랙 ↔ 확산</p>
+      </div>
+      <div class="rv d1">
+        <h3 class="sub-title" style="margin-top:0">학교가 주는 지원</h3>
+        <div class="support">
+          <div><span class="ic">🛠️</span><b>워크숍</b><span>「나도 개발자」 실습</span></div>
+          <div><span class="ic">🤝</span><b>멘토</b><span>업무·기술 멘토</span></div>
+          <div><span class="ic">🔑</span><b>계정</b><span>AI 계정·API 비용</span></div>
+          <div><span class="ic">⏱️</span><b>시간</b><span>업무 시간 일부 인정</span></div>
+        </div>
+        <div class="card pr" style="margin-top:14px"><span class="n" style="background:var(--C)">심사</span><div><b>공모와 투트랙 심사</b><span>제안서를 공모해 선정하고(ASU), 결과와 시도를 함께 봐요(KICOX).</span></div></div>
+        <div class="card pr" style="margin-top:10px"><span class="n" style="background:var(--C)">인정</span><div><b>성과 인정</b><span>우수 사례 표창, 참여 인센티브, 직무발명·저작권 등록 지원</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== D ===================== -->
+<section id="spread" class="lav">
+  <div class="wrap">
+    <div class="dd-head rv"><i class="code D">D</i><div><span class="k">발전과제 D · 확산과 성과관리</span><h2>한 사람의 시도가 <span class="hl">모두의 도구</span>가 되는 순환</h2><p>만들고 → 등록하고 → 소개하고 → 가져다 쓰고 → 재고 → 다음 기수가 개선해요.</p></div></div>
+    <div class="cycle-wrap">
+      <div class="cycle rv" id="cycle">
+        <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="150" fill="none" stroke="#d8dbf5" stroke-width="18"/><circle id="cycArc" cx="200" cy="200" r="150" fill="none" stroke="#e88a12" stroke-width="18" stroke-linecap="round" stroke-dasharray="157 786" transform="rotate(-90 200 200)"/></svg>
+        <div class="ccenter"><b>확산 순환</b><span>한 사람의 시도 →<br>모두의 도구</span></div>
+      </div>
+      <div class="rv d1">
+        <h3 class="sub-title" style="margin-top:0">효과는 4가지로 재요</h3>
+        <div class="metrics">
+          <div class="card metric"><span class="n">1</span><div><b>처리 시간</b><p>도입 전 1개월 · 후 1개월, 같은 업무를 비교</p><em>예: 성남시 사례</em></div></div>
+          <div class="card metric"><span class="n">2</span><div><b>반복 문의</b><p>전화·메일로 들어오는 같은 질문 건수</p><em>예: 장학금 지급일 문의</em></div></div>
+          <div class="card metric"><span class="n">3</span><div><b>절감 비용</b><p>외부 개발을 맡겼다면 들었을 비용 추산</p><em>예: 서울시 사례</em></div></div>
+          <div class="card metric"><span class="n">4</span><div><b>인수인계 생존</b><p>담당자 변경 후 6개월 이상 운영된 비율</p><em>이 연구의 핵심 지표</em></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="devices-list rv"><span class="chip">처별 전담자</span><span class="chip">이달의 도구</span><span class="chip">점심 시연회</span><span class="chip">우수사례집</span><span class="chip">신규·전보 직원 안내</span><span class="chip">직원 AI 모임</span></div>
+  </div>
+</section>
+
+<!-- ===================== ROADMAP ===================== -->
+<section id="roadmap">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">추진 일정 · 성과관리</span>
+      <h2 class="sec-title">2027년 시범부터 2030년 정착까지,<br><span class="hl">단계마다 관문</span>을 확인해요</h2>
+    </div>
+    <p class="swipe-hint">← 좌우로 밀어서 보세요 →</p>
+    <div class="scroll-x rv">
+      <div style="min-width:860px">
+        <div class="phases" style="margin-left:210px">
+          <div class="phase" style="background:#a9b4ff;color:#1b1d55">1단계 준비·시범<small>2027 상반기</small></div>
+          <div class="phase" style="background:#7c72ff">2단계 제도화<small>2027 하반기</small></div>
+          <div class="phase" style="background:var(--indigo2)">3단계 확산<small>2028</small></div>
+          <div class="phase" style="background:var(--navy)">4단계 고도화·정착<small>2029~2030</small></div>
+        </div>
+        <div class="gantt" id="gantt"></div>
+      </div>
+    </div>
+    <div class="gates" id="gates">
+      <div class="gate rv"><span class="k">관문 1 · 2027 상반기 끝</span><b>세부 지침 확정</b><span>장학 서비스 3종 시범 등록</span></div>
+      <div class="gate rv d1"><span class="k">관문 2 · 2027 하반기 끝</span><b>첫 정식 등록</b><span>메이커스 1기 수료</span></div>
+      <div class="gate rv d2"><span class="k">관문 3 · 2028 끝</span><b>등록 도구 누적 12건</b><span>타 부서 확산 6건</span></div>
+    </div>
+
+    <h3 class="sub-title rv">핵심 성과지표 — 눌러서 연도별 목표 보기</h3>
+    <div class="kpi-wrap">
+      <div class="kpi-btns rv" id="kpiBtns"></div>
+      <div class="card chart rv d1" id="chart"><div class="cols" id="chartCols"></div><div class="yrs"><span>2027</span><span>2028</span><span>2029</span><span>2030</span></div><p class="cap" id="chartCap"></p></div>
+    </div>
+    <div class="cadence rv">
+      <div><b>분기</b><br>등록·검수 현황 점검 (학교 도구함 통계)</div>
+      <div><b>반기</b><br>메이커스 기수 결과와 타 부서 확산 건수 점검</div>
+      <div><b>연간</b><br>효과 측정 결과 보고, 다음 해 목표·세부 지침 조정</div>
+      <div><b>환류</b><br>기수마다 막힌 단계를 기록해 교육·검수 절차 개선</div>
+    </div>
+    <p class="note rv" style="margin-top:12px">※ 목표값과 관리부서는 협의 전 제안(안)이에요.</p>
+  </div>
+</section>
+
+<!-- ===================== ORG ===================== -->
+<section id="org" class="alt">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">추진 체계 · KMU AHEAD TEAM</span>
+      <h2 class="sec-title">누가, 어떻게 <span class="hl">함께</span> 추진하나요</h2>
+    </div>
+    <div class="org-wrap">
+      <div class="card org rv">
+        <div class="onode" style="background:var(--navy);max-width:300px;margin:0 auto">기획팀 · 총괄<span>실행계획 · 성과관리 · 메이커스 · 대외 확산</span></div>
+        <div class="vl"></div>
+        <div class="lvl2"><div class="onode" style="background:var(--indigo2)">AI전략팀 · 운영<span>개발 규칙 · 등록제 사무국 · AI 모임</span></div><div class="comm">3자 검수위원회<span>현업·전산·개인정보</span></div></div>
+        <div class="vl"></div>
+        <div class="row3"><div>전산개발팀<span>허용 도구·도구함·이관</span></div><div>개인정보 담당<span>개인정보 도구 검수</span></div><div>총무팀<span>계정·비용, 교육, 전자결재</span></div></div>
+        <div class="makers">각 부서 메이커<span>과제 제안 · 도구 제작 · 운영 책임(책임자 + 대체 담당자)</span><em>← 처별 전담자(KMU AHEAD TEAM 10명)가 처 단위로 지원</em></div>
+        <details class="more-box"><summary>소요 예산(안) 보기</summary><div>
+          <table class="budget"><tr><th>항목</th><th>산출 기준</th><th>금액</th></tr>
+            <tr><td>실습형 워크숍 강사비</td><td>기수당 주 1회 × 4주</td><td>협의</td></tr>
+            <tr><td>처별 전담자 활동</td><td>10개 처 과제 발굴·실습 지원</td><td>협의</td></tr>
+            <tr><td>AI 계정·API 비용</td><td>메이커 과정 기간 계정, 등록 도구 운영비</td><td>협의</td></tr>
+            <tr><td>멘토 수당</td><td>멘토 1인당 기수별</td><td>협의</td></tr>
+            <tr><td>성과공유회·시상</td><td>연 1회, 결과·시도 투트랙</td><td>협의</td></tr>
+            <tr><td>학교 도구함</td><td>그룹웨어 게시판으로 시작</td><td>0</td></tr>
+            <tr><td>외부 대회·대학 간 공유</td><td>출품·발표 여비</td><td>협의</td></tr></table>
+          <p class="note" style="margin-top:10px">기존 직원 교육·혁신 인재 육성·부서 간 협업 프로그램 예산 안에서 우선 운영하고, 2028년 확산 단계에서 별도 편성을 검토해요.</p></div></details>
+      </div>
+      <div class="rv d1">
+        <div class="card hub-wrap"><div class="hub" id="hub"><svg id="hubSvg" viewBox="0 0 400 400"></svg><div class="hcore"><b>KMU AHEAD<br>TEAM</b><span>참가자 10명 → 10개 처</span></div></div></div>
+        <div class="roles">
+          <div class="card role"><span class="n">1</span><div><b>과제 발굴</b><span>담당 처 직원과 함께 반복 업무와 학생이 불편을 겪는 절차를 찾아요.</span></div></div>
+          <div class="card role"><span class="n">2</span><div><b>개발 지원</b><span>직원이 직접 AI 도구를 만들어 쓰도록 돕고 메이커스·등록제로 연결해요.</span></div></div>
+          <div class="card role"><span class="n">3</span><div><b>공동 과제 협업</b><span>여러 처에 공통된 과제는 K-Link 협업 방식(실무자 공동 설계 + 전산 검토)으로 함께 풀어요.</span></div></div>
+          <div class="card role"><span class="n">4</span><div><b>공유</b><span>유용한 도구와 만드는 방법을 다른 처에도 알려요 — 학교 도구함·우수사례집.</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="tl4 rv">
+      <div><b>2027 상반기</b><span>귀국 후 시범 적용 (참가 부서 팀원 1명)</span></div>
+      <div><b>2027 하반기</b><span>시범 결과로 처별 운영안 확정</span></div>
+      <div><b>2028</b><span>10개 처 전담 운영</span></div>
+      <div><b>2029~2030</b><span>처 공통 과제 협업 · 전담자 인수인계</span></div>
+    </div>
+    <p class="note rv" style="margin-top:12px">※ 메이커스는 도구를 직접 만드는 직원 과정, 처별 전담자는 연수 참가자 10명이 처마다 메이커를 찾고 돕는 역할이에요. 처 배정과 활동 방식은 시범 적용 후 협의해 확정해요.</p>
+  </div>
+</section>
+
+<!-- ===================== VISIT ===================== -->
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">현지 연수 연계</span>
+      <h2 class="sec-title">샌프란시스코·실리콘밸리 5곳에<br><span class="hl">같은 질문</span>을 던져요</h2>
+    </div>
+    <div class="visit-head rv"><span>📅 2027. 1. 19.(화) ~ 1. 30.(토)</span><span>✈️ 10박 12일</span><span>📍 샌프란시스코 · 실리콘밸리</span></div>
+    <div class="places">
+      <article class="card place rv"><div class="ph"><img src="assets/img/place_stanford.jpg" alt="Stanford University" loading="lazy"><span class="credit">Frank Schulenburg · CC BY-SA 4.0</span></div><div class="bd"><b>Stanford Univ.</b><p>추가 승인 기준과 기간, 만든 사람이 떠난 뒤 운영</p><div><i class="code A">A</i> <i class="code B">B</i></div></div></article>
+      <article class="card place rv d1"><div class="ph"><img src="assets/img/place_berkeley.jpg" alt="UC Berkeley" loading="lazy"><span class="credit">Doug Letterman · CC BY 2.0</span></div><div class="bd"><b>UC Berkeley</b><p>부서 AI 비서 검토 항목, 데이터 등급별 사용 기준</p><div><i class="code A">A</i> <i class="code B">B</i></div></div></article>
+      <article class="card place rv d2"><div class="ph"><img src="assets/img/place_minerva.jpg" alt="Minerva University 인근" loading="lazy"><span class="credit">Percival Kestreltail · CC BY-SA 4.0</span></div><div class="bd"><b>Minerva Univ.</b><p>현장 직원이 찾은 학생 불편이 디지털 서비스 개선으로 가는 경로</p><div><i class="code C">C</i></div></div></article>
+      <article class="card place rv d3"><div class="ph"><img src="assets/img/place_openai.jpg" alt="OpenAI 사옥" loading="lazy"><span class="credit">Coolcaesar · CC BY 4.0</span></div><div class="bd"><b>OpenAI</b><p>ChatGPT Edu 맞춤형 비서의 공유 범위·관리, 플러그인 이관</p><div><i class="code A">A</i> <i class="code D">D</i></div></div></article>
+      <article class="card place rv d4"><div class="ph"><img src="assets/img/place_google.jpg" alt="Google 캠퍼스 표지" loading="lazy"><span class="credit">Dietmar Rabich · CC BY-SA 4.0</span></div><div class="bd"><b>Google</b><p>Gemini for Education Gem 공유 범위와 관리 방식</p><div><i class="code B">B</i> <i class="code D">D</i></div></div></article>
+    </div>
+    <div class="quote rv"><small>현장 공통 질문</small>“귀 기관의 직원이 이런 도구를 제안했다면 어떤 지원을 받아서 만들고, 어떤 검토를 거쳐 실제로 상용화 시킬 수 있는지?”</div>
+    <div class="qs">
+      <div class="card rv"><span class="n">질문 1</span><p>개발 경험이 없는 직원은 어떤 지원을 받으면 첫 도구를 만들 수 있는가?</p><div><i class="code C">C</i></div></div>
+      <div class="card rv d1"><span class="n">질문 2</span><p>실제 업무에 적용하기까지 누가 무엇을 검토하고, 도입 후에는 누가 운영하는가?</p><div><i class="code A">A</i> <i class="code B">B</i></div></div>
+      <div class="card rv d2"><span class="n">질문 3</span><p>한 직원의 경험을 어떻게 넓히고, 대학은 효과를 어떻게 확인하는가?</p><div><i class="code D">D</i></div></div>
+    </div>
+    <h3 class="sub-title rv">연구·조사 방법</h3>
+    <div class="method rv">
+      <div><b>사전 자료조사</b><span>방문기관 AI 지침·교육과정·공유 사례, 국내 대학 사례 비교</span></div>
+      <div><b>우리 대학 사례 분석</b><span>장학 서비스 3종의 개발 계기·시험·이용 실적, 혼자 겪은 어려움 → 질문지</span></div>
+      <div><b>현장 면담·시연</b><span>행정·IT 담당자에게 3종을 시연하고 공통 질문</span></div>
+      <div><b>기관 간 비교</b><span>직원 교육·개발 지원 / 검수·승인 기준 / 운영·인수인계 / 부서 간 공유·활용</span></div>
+      <div><b>귀국 후 시범 적용</b><span>참가 부서 팀원 1명과 시범 → 2027년 2월 실행방안 보완</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AFTER ===================== -->
+<section id="after" class="alt">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">귀국 후 시범 적용 · 성과 공유</span>
+      <h2 class="sec-title">팀원 1명과 먼저 해 보고,<br><span class="hl">워크숍</span>으로 넓혀요</h2>
+    </div>
+    <div class="after-grid">
+      <div class="card rv" style="padding:28px">
+        <span class="chip wrap">STEP 1 · 귀국 후 시범 적용 · 참가 부서 팀원 1명 (2027. 2.~)</span>
+        <div class="vtl" style="margin-top:22px">
+          <div class="it"><i>1</i><b>대상 선정</b><span>KMU AHEAD 참가 부서의 팀원 1명</span></div>
+          <div class="it"><i>2</i><b>과제 선정</b><span>반복 확인이 많고 처리 기준이 분명한 업무 1가지</span></div>
+          <div class="it"><i>3</i><b>제작 지원</b><span>직접 만들기 또는 기존 도구 수정 — 연구자가 멘토로 시제품 제작·시험까지 지원</span></div>
+          <div class="it"><i>4</i><b>어려움 기록</b><span>어느 단계에서 어떤 도움이 필요했는지 기록 → 교육·지원 절차에 반영</span></div>
+          <div class="it"><i>5</i><b>확인 · 공유</b><span>직접 완성했는지, 다른 담당자도 안내서로 운영할 수 있는지, 처리 시간·문의 건수 전후 비교</span></div>
+        </div>
+      </div>
+      <div class="card rv d1" style="padding:28px">
+        <span class="chip wrap">STEP 2 · 성과 공유와 확산</span>
+        <h3 style="font-size:21px;color:var(--navy);margin:16px 0 4px">실습형 워크숍 「나도 개발자: AI 업무 도구 만들기」<span class="note"> (가칭)</span></h3>
+        <div class="ws"><div>반복 업무<br>1가지 고르기</div><div>시제품<br>만들기</div><div>구성원<br>의견 받기</div><div>고쳐서<br>완성</div></div>
+        <p class="note">교재: 장학 서비스 3종 제작 과정 — 참여 직원이 자기 부서 업무와 학생 수요에 맞게 응용해요.</p>
+        <div class="kv2">
+          <div><span class="chip v">성과공유회</span><span>탐방 결과와 시범 사례를 직접 시연하고 워크숍 참여자를 모집해요.</span></div>
+          <div><span class="chip v">이후 확산</span><span>그룹웨어 게시 · 우수사례집 · 직원 커뮤니티로 이어져요 (발전과제 D).</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EFFECT ===================== -->
+<section id="effect">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">기대효과</span>
+      <h2 class="sec-title">학생은 기다리지 않고, 직원은 스스로 고치고,<br>대학은 <span class="hl">현장 맞춤 도구</span>를 쌓아요</h2>
+    </div>
+    <div class="eff3">
+      <article class="card eff rv"><div class="eh" style="background:linear-gradient(135deg,#6aa8ff,#3a7be0)"><span class="ic">🎓</span><b>학생</b></div>
+        <ul><li>문의하지 않아도 필요한 정보를 바로 찾아요</li><li>헛걸음과 놓친 신청이 줄어요</li><li>AI 사용 표시와 사람 확인으로 믿을 수 있는 안내</li><li>담당자가 바뀌어도 같은 서비스를 이용해요</li></ul>
+        <div class="ind"><b>확인 지표</b> 반복 문의 건수 · 도구 이용 수</div></article>
+      <article class="card eff rv d1"><div class="eh" style="background:linear-gradient(135deg,var(--indigo2),#3b30c4)"><span class="ic">🧑‍💼</span><b>직원</b></div>
+        <ul><li>반복 업무를 스스로 줄이는 경험</li><li>만든 성과를 인정받는 경로 (인증·지식재산)</li><li>담당자가 바뀌어도 이어지는 업무</li><li>부서를 넘는 동료·멘토 네트워크</li></ul>
+        <div class="ind"><b>확인 지표</b> 처리 시간 · 메이커 수료·인증 수</div></article>
+      <article class="card eff rv d2"><div class="eh" style="background:linear-gradient(135deg,#2a2f86,var(--navy))"><span class="ic">🏛️</span><b>대학</b></div>
+        <ul><li>외부 개발 없이 현장 맞춤 도구 축적</li><li>검수 기록이 남는 안전한 AI 활용</li><li>변화에 적극적인 조직 문화</li><li>직원 주도 AI 혁신의 대외 모델</li></ul>
+        <div class="ind"><b>확인 지표</b> 등록 도구 수 · 타 부서 확산 건수</div></article>
+    </div>
+    <h3 class="sub-title rv">지금과 2030년의 모습 <button class="btn line sm" id="flipAll" style="margin-left:auto">모두 뒤집기 ↻</button></h3>
+    <div class="flips" id="flips">
+      <div class="flip rv" tabindex="0"><div class="in"><div class="f"><small>지금</small><h5>만드는 사람</h5><p>관심 있는 직원 몇 명의 개인 시도</p><span class="hint">눌러서 2030년 보기 →</span></div><div class="b"><small>2030년</small><h5>만드는 사람</h5><p>기수제로 키운 메이커 80명</p><span class="hint">← 지금</span></div></div></div>
+      <div class="flip rv d1" tabindex="0"><div class="in"><div class="f"><small>지금</small><h5>도구의 주인</h5><p>만든 개인 — 자리를 옮기면 멈춤</p><span class="hint">눌러서 2030년 보기 →</span></div><div class="b"><small>2030년</small><h5>도구의 주인</h5><p>학교 — 등록번호 · 책임자 2인</p><span class="hint">← 지금</span></div></div></div>
+      <div class="flip rv d2" tabindex="0"><div class="in"><div class="f"><small>지금</small><h5>안전 확인</h5><p>개인 판단, 확인 기록 없음</p><span class="hint">눌러서 2030년 보기 →</span></div><div class="b"><small>2030년</small><h5>안전 확인</h5><p>정보 공개 수준별 간이·정식 검수 기록</p><span class="hint">← 지금</span></div></div></div>
+      <div class="flip rv d3" tabindex="0"><div class="in"><div class="f"><small>지금</small><h5>알리는 방법</h5><p>입소문</p><span class="hint">눌러서 2030년 보기 →</span></div><div class="b"><small>2030년</small><h5>알리는 방법</h5><p>학교 도구함 · 처별 전담자 · 우수사례집</p><span class="hint">← 지금</span></div></div></div>
+      <div class="flip rv d4" tabindex="0"><div class="in"><div class="f"><small>지금</small><h5>성과 증명</h5><p>사이트 방문 수</p><span class="hint">눌러서 2030년 보기 →</span></div><div class="b"><small>2030년</small><h5>성과 증명</h5><p>처리 시간 · 반복 문의 전후 비교</p><span class="hint">← 지금</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CLOSING ===================== -->
+<section class="closing">
+  <div class="beams"></div>
+  <div class="wrap" style="position:relative">
+    <p class="rv">일선의 불편은 일선의 직원이 가장 먼저 찾아냅니다</p>
+    <h2 class="rv d1">한 사람의 시도를,<br><span class="yel">대학의 체계</span>로</h2>
+    <a class="btn y rv d2" href="#top">처음으로 ↑</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>참고 자료</h4>
+        <details><summary>해외 대학 · AI 기업</summary><ul>
+          <li><b>ASU</b> ASU Enterprise Technology(2024. 3.) · OpenAI 고객 사례 · ASU News · ai.asu.edu AI Innovation Challenge</li>
+          <li><b>U-M</b> EDUCAUSE Review(2024. 2.) · U-M ITS 「Maizey In Depth」·「AI Services Pricing」 · LSA Technology Services</li>
+          <li><b>Stanford</b> Stanford UIT 「New AI Tools for Stanford Arrive June 30」 · 「AI API Gateway」 · AI Services Matrix</li>
+          <li><b>UC Berkeley</b> Berkeley AI 「BearGPT Enterprise Assistants」 · 「Campus AI Sandbox」 · 「Licensed AI Tools」</li>
+          <li><b>OpenAI · Google</b> OpenAI Help Center 「Managing GPT access」·「Custom GPT retirement」 · Google Workspace Updates 「Gems sharing」(2025. 9.)</li>
+          <li><b>UC San Diego · Georgia State</b> TritonAI 「AI Use-Case Meeting」 · Brookings(2018. 9. 11.) · Page &amp; Gehlbach, AERA Open(2017) · GSU NISS(2022)</li>
+        </ul></details>
+        <details><summary>국내 공공부문</summary><ul>
+          <li><b>행정안전부</b> 「공무원의 AI 활용 직접개발 활성화 및 확산 방안」(2026. 9. 8. 국무회의) · KDI 경제교육·정보센터 · AI 정부 실험실 시범 운영 보도</li>
+          <li><b>AI 챔피언</b> ZDNet Korea(2026. 9. 4.) · 헤럴드경제(2026. 5. 6.) · 아이뉴스24</li>
+          <li><b>공공 AI 대전환 챌린지</b> KDI 경제교육·정보센터(2026. 10. 21.) · 행정안전부 결선 보도(2026. 11.) · 헤럴드경제(2026. 12. 1.)</li>
+          <li><b>전북·광진구</b> 전자신문(2026. 9. 11.) · <b>공공기관 AI 혁신 챌린지</b> 파이낸셜뉴스(2026. 4. 26.) · KDI(2026. 10. 28.)</li>
+          <li><b>aT · KICOX</b> 메트로신문(2026. 10. 25.) · 헤럴드경제(2026. 4. 22.)</li>
+          <li><b>지방정부 장관상</b> 경북매일(2026. 9. 15. · 11. 1.) · 경향신문(2026. 8. 2.) · 전자신문(2026. 7. 31.) · 메트로신문 · 충북일보 · KBS 청주 · 바이라인네트워크 · 인천시 보도자료(2025. 12. 26. · 2026. 1. 16.)</li>
+          <li><b>교내</b> 학생처 장학복지팀 자료 (장학 서비스 3종 방문 수, 성과 공유회 수상, 저작권 등록)</li>
+        </ul></details>
+        <details><summary>사진 · 영상</summary><ul>
+          <li>방문기관 사진: Wikimedia Commons — Stanford: Frank Schulenburg(CC BY-SA 4.0) · UC Berkeley: Doug Letterman(CC BY 2.0) · Minerva: Percival Kestreltail(CC BY-SA 4.0) · OpenAI: Coolcaesar(CC BY 4.0) · Google: Dietmar Rabich(CC BY-SA 4.0)</li>
+          <li>영상: 각 채널이 YouTube에 공개한 영상을 삽입했어요 (OpenAI · University of Michigan · Google Workspace · Atlanta News First · 대전MBC · YTN · MBN · 목포MBC)</li>
+          <li>장학 서비스 화면: 학생처 장학복지팀 직접 제작</li>
+        </ul></details>
+      </div>
+      <div>
+        <h4>KMU AHEAD 2027</h4>
+        <p>모든 직원이 개발자가 되는 대학<br>— 현업 직원의 AI 도구 개발을 검수·공유·확산하는 제도 모델</p>
+        <p style="margin-top:10px">계명대학교 학생처 장학복지팀 · 2026. 12.</p>
+        <p class="disc">이 사이트는 「직원 AI 도구 개발 제도화 방안(안)」을 쉽게 풀어 쓴 요약판이에요. 목표값·주관부서·예산은 협의 전 제안(안)이며, 사례는 2026. 12. 공개 자료 기준이에요. 현지 연수(2027. 1.) 결과를 반영해 보완할 예정이에요.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="맨 위로">↑</button>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="panel" id="panel"></div></div>
+<div class="lb" id="lb"><img alt=""></div>
+<script src="assets/app.js?v=2"></script>
+</body>
+</html>
